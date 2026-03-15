@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# User config (generated at runtime)
+profile.json
+history.json
+jellyfin_config.json
+
+# Manifests (generated during runs)
+organized_manifest.json
+jellyfin_manifest.json
+
+# Backup scripts generated on SSD
+backup_sync.sh
